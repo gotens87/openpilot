@@ -17,8 +17,12 @@ import sys
 
 MPC_PATH = "/data/openpilot/openpilot/selfdrive/controls/lib/longitudinal_mpc_lib/long_mpc.py"
 
-OLD_CONST = "STOP_DISTANCE = 6.0\n"
-NEW_CONST = """STOP_DISTANCE = 6.0
+OLD_CONST = """def get_safe_obstacle_distance(v_ego, t_follow):
+  return (v_ego**2) / (2 * COMFORT_BRAKE) + t_follow * v_ego + STOP_DISTANCE
+"""
+NEW_CONST = """def get_safe_obstacle_distance(v_ego, t_follow):
+  return (v_ego**2) / (2 * COMFORT_BRAKE) + t_follow * v_ego + STOP_DISTANCE
+
 _DRAFT_M = 2.5
 
 
