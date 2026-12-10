@@ -68,7 +68,8 @@ DRIFT_LOG = os.path.join(MARKER_DIR, "settings_drift.log")
 # against get() means no drift -> no write -> no log.
 DESIRED_PARAMS = {
   "IsMetric": True,
-  "ExperimentalMode": False,
+  "ExperimentalMode": True,
+  "ConvergeToSetSpeed": True,
   "EngageVolume": 0,
   "ForceStops": False,
   "FasterLeadTakeoff": True,
