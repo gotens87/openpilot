@@ -96,7 +96,7 @@ DESIRED_PARAMS = {
 # change is recorded via select_provider and applied by activate_at_boot
 # on the NEXT boot; no reboot is forced and enforcement converges instead
 # of looping.
-DESIRED_MODEL = "ch3"
+DESIRED_MODEL = "spz_polaris_vega2"
 DESIRED_PROVIDER = "konik"
 
 
