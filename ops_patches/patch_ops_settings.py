@@ -73,7 +73,7 @@ DESIRED_PARAMS = {
   "EngageVolume": 0,
   "ForceStops": True,
   "CameraView": 0,
-  "LaneCentering": True,
+  "LaneCentering": False,
   "AlphaLongitudinalEnabled": True,
   "SNGHack": True,
   "SpeedLimitController": True,
