@@ -81,7 +81,7 @@ esac
 #  - patch_camry_small_step.py -- superseded by patch_camry_cruise_shaper.py
 #    (the shaper never needed its cap: a pulse owns the candidate while active).
 #
-# Moved to ZeroG modules (gotens87/ZeroG, 2026-12-31): park-offroad, reboot-on-disengage, galaxy-tailscale, speed-match, launch-accel.
+# Moved to ZeroG modules (gotens87/ZeroG, 2026-12-31): park-offroad, deferred-reboot, tailscale, speedo-match, full-launch.
 #
 # Removed from the dom set -- not in the build; nothing kept may depend on
 # these or on the names camry_sdsu / CAMRY_SNG_HACK / DEPENDENCIES that
