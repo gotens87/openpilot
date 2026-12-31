@@ -45,7 +45,6 @@ case "$PATCHER_SET" in
       patch_sdsu_long.py
       patch_fan_floor.py
       patch_ops_settings.py
-      patch_reboot_on_disengage.py
       patch_galaxy_tailscale.py
       patch_camry_accel_limit.py
     )
@@ -53,7 +52,6 @@ case "$PATCHER_SET" in
       "Match Reported Vehicle Speed (Testing)"
       "Keep C3 Fan at 50% Minimum"
       "Boot settings enforcement"
-      "Delay Reboot Until Disengaged"
       "Add Tailscale to Galaxy"
       "Restore 2.0 Launch Accel on Radar-Filter Camry"
     )
@@ -89,9 +87,7 @@ esac
 #  - patch_camry_small_step.py -- superseded by patch_camry_cruise_shaper.py
 #    (the shaper never needed its cap: a pulse owns the candidate while active).
 #
-# Moved to the ZeroG module gotens87/ZeroG modules/park-offroad (2026-12-31);
-# file kept at ops_patches/archive/2026-12-31-patch_park_offroad.py. The default
-# (stable rollback) set still lists it until that branch is retired.
+# Moved to ZeroG modules (gotens87/ZeroG, 2026-12-31): park-offroad, reboot-on-disengage.
 #
 # Removed from the dom set -- not in the build; nothing kept may depend on
 # these or on the names camry_sdsu / CAMRY_SNG_HACK / DEPENDENCIES that
