@@ -43,7 +43,6 @@ case "$PATCHER_SET" in
   dom)
     PATCHERS=(
       patch_sdsu_long.py
-      patch_park_offroad.py
       patch_fan_floor.py
       patch_ops_settings.py
       patch_reboot_on_disengage.py
@@ -52,7 +51,6 @@ case "$PATCHER_SET" in
     )
     SUBJECTS=(
       "Match Reported Vehicle Speed (Testing)"
-      "Park auto-offroad"
       "Keep C3 Fan at 50% Minimum"
       "Boot settings enforcement"
       "Delay Reboot Until Disengaged"
@@ -90,6 +88,10 @@ esac
 #  - patch_camry_smooth_onset.py -- marker was already off; no longer applies.
 #  - patch_camry_small_step.py -- superseded by patch_camry_cruise_shaper.py
 #    (the shaper never needed its cap: a pulse owns the candidate while active).
+#
+# Moved to the ZeroG module gotens87/ZeroG modules/park-offroad (2026-12-31);
+# file kept at ops_patches/archive/2026-12-31-patch_park_offroad.py. The default
+# (stable rollback) set still lists it until that branch is retired.
 #
 # Removed from the dom set -- not in the build; nothing kept may depend on
 # these or on the names camry_sdsu / CAMRY_SNG_HACK / DEPENDENCIES that
