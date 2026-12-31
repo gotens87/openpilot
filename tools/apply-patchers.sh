@@ -34,7 +34,7 @@ PATCHER_SET=${PATCHER_SET:-default}
 case "$PATCHER_SET" in
   default)
     PATCHERS=(
-      patch_park_offroad.py
+      archive/2026-12-31-patch_park_offroad.py
     )
     SUBJECTS=(
       "Park auto-offroad"
